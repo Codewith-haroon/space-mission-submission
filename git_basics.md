@@ -1,4 +1,4 @@
-# Git basics (in my own words)
+# Git basics
 
 - git init
   Creates a new local Git repository in the current folder. After running this, Git starts tracking changes.
